@@ -1,0 +1,59 @@
+# Python
+.pytest_cache/
+.test-*/
+__pycache__/
+*.py[cod]
+*$py.class
+*.so
+.Python
+venv/
+.venv/
+env/
+.env
+*.egg-info/
+dist/
+build/
+*.db
+
+# Uploads (keep directory, ignore contents)
+backend/uploads/*
+!backend/uploads/.gitkeep
+
+# Node
+node_modules/
+frontend/dist/
+frontend/dist-ssr/
+*.local
+
+# Logs
+logs/
+*.log
+npm-debug.log*
+
+# IDE / OS
+.vscode/*
+!.vscode/extensions.json
+.idea/
+.DS_Store
+Thumbs.db
+*.suo
+*.ntvs*
+*.njsproj
+*.sln
+*.sw?
+# Runtime generated data
+backend/processed/
+backend/sessions/
+# Local audit secrets, chain artifacts and development evidence
+**/.env.*
+!**/.env.example
+blockchain/artifacts/
+blockchain/cache/
+blockchain/deployments/
+backend/audit_demo/
+*.db-shm
+*.db-wal
+
+# Duplicate nested copies; publish only the top-level project
+/SenitalAI/
+/SentinelAI/
